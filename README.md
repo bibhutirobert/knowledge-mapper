@@ -1,4 +1,10 @@
-# Knowledge Mapper
+# 🧠 Knowledge Mapper
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![spaCy](https://img.shields.io/badge/NLP-spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![NetworkX](https://img.shields.io/badge/graphs-NetworkX%20%2B%20pyvis-2C5BB4?style=flat-square)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 A research-grade system that converts PDF books into compressed knowledge graphs and interactive mind maps. Implements the RESEARCH_LAYER, SYSTEM_ARCHITECTURE, and COMPRESSION_ENGINE specifications.
 
@@ -29,7 +35,7 @@ A research-grade system that converts PDF books into compressed knowledge graphs
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/knowledge-mapper.git
+git clone https://github.com/bibhutirobert/knowledge-mapper.git
 cd knowledge-mapper
 
 # Create and activate a virtual environment
@@ -155,3 +161,9 @@ Edit values at the top of each module file:
 ## Licence
 
 MIT
+
+---
+
+## Author
+
+Built by **[Bibhuti R Bhushan](https://github.com/bibhutirobert)**, Process Improvement Lead in insurance, building applied AI for real-world operations.
